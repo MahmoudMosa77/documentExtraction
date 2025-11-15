@@ -1,0 +1,8 @@
+gradio>=4.0.0
+transformers>=4.38.0
+torch>=2.1.0
+paddlepaddle==2.5.2
+paddleocr==2.7.0.3
+pdf2image
+pillow
+numpy
